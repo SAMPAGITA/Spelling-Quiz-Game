@@ -1,0 +1,301 @@
+/* made by group 3 grade 11 ict */
+
+        body {
+            background-color: #1a1a2e;
+            font-family: arial, sans-serif;
+            color: white;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 15px;
+            background-color: #16213e;
+            border: 2px solid #0f3460;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            color: #e94560;
+            font-size: 28px;
+            margin: 0 0 5px 0;
+            text-shadow: 2px 2px 4px black;
+        }
+
+        .header p {
+            color: #a8b2d8;
+            font-size: 13px;
+            margin: 0;
+        }
+
+        /* i copied some of this css from w3schools lol */
+
+        .question-container {
+            background: #16213e;
+            border: 2px solid #0f3460;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .question-number {
+            color: #a8b2d8;
+            font-size: 12px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .question-text {
+            font-size: 20px;
+            color: #e0e0e0;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .word-highlight {
+            color: #f5a623;
+            font-weight: bold;
+            font-size: 24px;
+            display: block;
+            text-align: center;
+            margin: 10px 0 20px 0;
+            letter-spacing: 3px;
+        }
+
+        .choices {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .choice-label {
+            display: block;
+            background: #0f3460;
+            border: 2px solid #1a5276;
+            border-radius: 6px;
+            padding: 12px 15px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 15px;
+        }
+
+        .choice-label:hover {
+            background: #1a5276;
+            border-color: #e94560;
+            transform: scale(1.02);
+        }
+
+        input[type="radio"] {
+            margin-right: 8px;
+            accent-color: #e94560;
+        }
+
+        .correct-msg, .wrong-msg {
+            display: none;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            margin-top: 12px;
+            font-size: 15px;
+        }
+
+        /* ==== Q1: correct = B ==== */
+        #q1b:checked ~ * .q1box .choices label[for="q1b"] { background: green; border-color: lightgreen; }
+        #q1a:checked ~ * .q1box .choices label[for="q1a"],
+        #q1c:checked ~ * .q1box .choices label[for="q1c"],
+        #q1d:checked ~ * .q1box .choices label[for="q1d"] { background: #6e1c1c; border-color: #e94560; }
+        #q1a:checked ~ * .q1box .choices label[for="q1b"],
+        #q1c:checked ~ * .q1box .choices label[for="q1b"],
+        #q1d:checked ~ * .q1box .choices label[for="q1b"] { background: green; border-color: lightgreen; }
+        #q1b:checked ~ * .q1box .correct-msg { display:block; color:lightgreen; background:#1a4a1a; border:1px solid green; }
+        #q1a:checked ~ * .q1box .wrong-msg,
+        #q1c:checked ~ * .q1box .wrong-msg,
+        #q1d:checked ~ * .q1box .wrong-msg { display:block; color:#e94560; background:#3a1a1a; border:1px solid #e94560; }
+
+        /* ==== Q2: correct = C ==== */
+        #q2c:checked ~ * .q2box .choices label[for="q2c"] { background: green; border-color: lightgreen; }
+        #q2a:checked ~ * .q2box .choices label[for="q2a"],
+        #q2b:checked ~ * .q2box .choices label[for="q2b"],
+        #q2d:checked ~ * .q2box .choices label[for="q2d"] { background: #6e1c1c; border-color: #e94560; }
+        #q2a:checked ~ * .q2box .choices label[for="q2c"],
+        #q2b:checked ~ * .q2box .choices label[for="q2c"],
+        #q2d:checked ~ * .q2box .choices label[for="q2c"] { background: green; border-color: lightgreen; }
+        #q2c:checked ~ * .q2box .correct-msg { display:block; color:lightgreen; background:#1a4a1a; border:1px solid green; }
+        #q2a:checked ~ * .q2box .wrong-msg,
+        #q2b:checked ~ * .q2box .wrong-msg,
+        #q2d:checked ~ * .q2box .wrong-msg { display:block; color:#e94560; background:#3a1a1a; border:1px solid #e94560; }
+
+        /* ==== Q3: correct = A ==== */
+        #q3a:checked ~ * .q3box .choices label[for="q3a"] { background: green; border-color: lightgreen; }
+        #q3b:checked ~ * .q3box .choices label[for="q3b"],
+        #q3c:checked ~ * .q3box .choices label[for="q3c"],
+        #q3d:checked ~ * .q3box .choices label[for="q3d"] { background: #6e1c1c; border-color: #e94560; }
+        #q3b:checked ~ * .q3box .choices label[for="q3a"],
+        #q3c:checked ~ * .q3box .choices label[for="q3a"],
+        #q3d:checked ~ * .q3box .choices label[for="q3a"] { background: green; border-color: lightgreen; }
+        #q3a:checked ~ * .q3box .correct-msg { display:block; color:lightgreen; background:#1a4a1a; border:1px solid green; }
+        #q3b:checked ~ * .q3box .wrong-msg,
+        #q3c:checked ~ * .q3box .wrong-msg,
+        #q3d:checked ~ * .q3box .wrong-msg { display:block; color:#e94560; background:#3a1a1a; border:1px solid #e94560; }
+
+        /* ==== Q4: correct = D ==== */
+        #q4d:checked ~ * .q4box .choices label[for="q4d"] { background: green; border-color: lightgreen; }
+        #q4a:checked ~ * .q4box .choices label[for="q4a"],
+        #q4b:checked ~ * .q4box .choices label[for="q4b"],
+        #q4c:checked ~ * .q4box .choices label[for="q4c"] { background: #6e1c1c; border-color: #e94560; }
+        #q4a:checked ~ * .q4box .choices label[for="q4d"],
+        #q4b:checked ~ * .q4box .choices label[for="q4d"],
+        #q4c:checked ~ * .q4box .choices label[for="q4d"] { background: green; border-color: lightgreen; }
+        #q4d:checked ~ * .q4box .correct-msg { display:block; color:lightgreen; background:#1a4a1a; border:1px solid green; }
+        #q4a:checked ~ * .q4box .wrong-msg,
+        #q4b:checked ~ * .q4box .wrong-msg,
+        #q4c:checked ~ * .q4box .wrong-msg { display:block; color:#e94560; background:#3a1a1a; border:1px solid #e94560; }
+
+        /* ==== Q5: correct = B ==== */
+        #q5b:checked ~ * .q5box .choices label[for="q5b"] { background: green; border-color: lightgreen; }
+        #q5a:checked ~ * .q5box .choices label[for="q5a"],
+        #q5c:checked ~ * .q5box .choices label[for="q5c"],
+        #q5d:checked ~ * .q5box .choices label[for="q5d"] { background: #6e1c1c; border-color: #e94560; }
+        #q5a:checked ~ * .q5box .choices label[for="q5b"],
+        #q5c:checked ~ * .q5box .choices label[for="q5b"],
+        #q5d:checked ~ * .q5box .choices label[for="q5b"] { background: green; border-color: lightgreen; }
+        #q5b:checked ~ * .q5box .correct-msg { display:block; color:lightgreen; background:#1a4a1a; border:1px solid green; }
+        #q5a:checked ~ * .q5box .wrong-msg,
+        #q5c:checked ~ * .q5box .wrong-msg,
+        #q5d:checked ~ * .q5box .wrong-msg { display:block; color:#e94560; background:#3a1a1a; border:1px solid #e94560; }
+
+        /* ==== SCORE SUMMARY ==== */
+        .score-summary {
+            max-width: 650px;
+            margin: 25px auto 10px auto;
+            background: #16213e;
+            border: 2px solid #0f3460;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .score-summary h2 {
+            color: #f5a623;
+            margin: 0 0 5px 0;
+            font-size: 22px;
+        }
+
+        .score-results {
+            margin: 15px 0;
+            text-align: left;
+        }
+
+        .result-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 12px;
+            border-bottom: 1px solid #0f3460;
+            font-size: 15px;
+        }
+
+        .result-label { color: #a8b2d8; min-width: 100px; }
+
+        .r-default { color: #555; }
+        .r-correct  { display: none; color: lightgreen; }
+        .r-wrong    { display: none; color: #e94560; }
+
+        /* Q1 score row */
+        #q1b:checked ~ * .s-q1 .r-default { display:none; }
+        #q1b:checked ~ * .s-q1 .r-correct  { display:inline; }
+        #q1a:checked ~ * .s-q1 .r-default,
+        #q1c:checked ~ * .s-q1 .r-default,
+        #q1d:checked ~ * .s-q1 .r-default  { display:none; }
+        #q1a:checked ~ * .s-q1 .r-wrong,
+        #q1c:checked ~ * .s-q1 .r-wrong,
+        #q1d:checked ~ * .s-q1 .r-wrong    { display:inline; }
+
+        /* Q2 score row */
+        #q2c:checked ~ * .s-q2 .r-default { display:none; }
+        #q2c:checked ~ * .s-q2 .r-correct  { display:inline; }
+        #q2a:checked ~ * .s-q2 .r-default,
+        #q2b:checked ~ * .s-q2 .r-default,
+        #q2d:checked ~ * .s-q2 .r-default  { display:none; }
+        #q2a:checked ~ * .s-q2 .r-wrong,
+        #q2b:checked ~ * .s-q2 .r-wrong,
+        #q2d:checked ~ * .s-q2 .r-wrong    { display:inline; }
+
+        /* Q3 score row */
+        #q3a:checked ~ * .s-q3 .r-default { display:none; }
+        #q3a:checked ~ * .s-q3 .r-correct  { display:inline; }
+        #q3b:checked ~ * .s-q3 .r-default,
+        #q3c:checked ~ * .s-q3 .r-default,
+        #q3d:checked ~ * .s-q3 .r-default  { display:none; }
+        #q3b:checked ~ * .s-q3 .r-wrong,
+        #q3c:checked ~ * .s-q3 .r-wrong,
+        #q3d:checked ~ * .s-q3 .r-wrong    { display:inline; }
+
+        /* Q4 score row */
+        #q4d:checked ~ * .s-q4 .r-default { display:none; }
+        #q4d:checked ~ * .s-q4 .r-correct  { display:inline; }
+        #q4a:checked ~ * .s-q4 .r-default,
+        #q4b:checked ~ * .s-q4 .r-default,
+        #q4c:checked ~ * .s-q4 .r-default  { display:none; }
+        #q4a:checked ~ * .s-q4 .r-wrong,
+        #q4b:checked ~ * .s-q4 .r-wrong,
+        #q4c:checked ~ * .s-q4 .r-wrong    { display:inline; }
+
+        /* Q5 score row */
+        #q5b:checked ~ * .s-q5 .r-default { display:none; }
+        #q5b:checked ~ * .s-q5 .r-correct  { display:inline; }
+        #q5a:checked ~ * .s-q5 .r-default,
+        #q5c:checked ~ * .s-q5 .r-default,
+        #q5d:checked ~ * .s-q5 .r-default  { display:none; }
+        #q5a:checked ~ * .s-q5 .r-wrong,
+        #q5c:checked ~ * .s-q5 .r-wrong,
+        #q5d:checked ~ * .s-q5 .r-wrong    { display:inline; }
+
+        /* score messages shown always - student counts their checkmarks */
+        .score-messages {
+            margin-top: 20px;
+            border-top: 1px solid #0f3460;
+            padding-top: 15px;
+        }
+
+        .score-msg {
+            font-size: 17px;
+            font-weight: bold;
+            padding: 10px 14px;
+            border-radius: 8px;
+            margin-top: 8px;
+        }
+
+        .msg-1 { color: #e94560; background: #2a1010; }
+        .msg-2 { color: #f5a623; background: #2a1f10; }
+        .msg-3 { color: #f5f542; background: #2a2a10; }
+        .msg-4 { color: #42f548; background: #102a10; }
+        .msg-5 { color: gold;    background: #2a2510; border: 1px solid gold; }
+
+        .all-questions { max-width: 650px; margin: 0 auto; }
+
+        .instructions {
+            background: #0f3460;
+            border-left: 4px solid #e94560;
+            padding: 12px 15px;
+            margin-bottom: 20px;
+            border-radius: 0 6px 6px 0;
+            font-size: 13px;
+            color: #a8b2d8;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .footer {
+            text-align: center;
+            color: #555;
+            font-size: 12px;
+            margin-top: 30px;
+        }
