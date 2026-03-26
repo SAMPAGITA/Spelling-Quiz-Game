@@ -1,0 +1,240 @@
+<!--
+        IMPORTANT: all hidden radios are placed here at the very top of body
+        so that they are CSS siblings (~) of everything below them
+        this is how the css checkbox trick works - teacher taught us this
+    -->
+    <input type="radio" id="q1a" name="q1" style="display:none">
+    <input type="radio" id="q1b" name="q1" style="display:none">
+    <input type="radio" id="q1c" name="q1" style="display:none">
+    <input type="radio" id="q1d" name="q1" style="display:none">
+    <input type="radio" id="q2a" name="q2" style="display:none">
+    <input type="radio" id="q2b" name="q2" style="display:none">
+    <input type="radio" id="q2c" name="q2" style="display:none">
+    <input type="radio" id="q2d" name="q2" style="display:none">
+    <input type="radio" id="q3a" name="q3" style="display:none">
+    <input type="radio" id="q3b" name="q3" style="display:none">
+    <input type="radio" id="q3c" name="q3" style="display:none">
+    <input type="radio" id="q3d" name="q3" style="display:none">
+    <input type="radio" id="q4a" name="q4" style="display:none">
+    <input type="radio" id="q4b" name="q4" style="display:none">
+    <input type="radio" id="q4c" name="q4" style="display:none">
+    <input type="radio" id="q4d" name="q4" style="display:none">
+    <input type="radio" id="q5a" name="q5" style="display:none">
+    <input type="radio" id="q5b" name="q5" style="display:none">
+    <input type="radio" id="q5c" name="q5" style="display:none">
+    <input type="radio" id="q5d" name="q5" style="display:none">
+
+    <div class="header">
+        <h1>🎮 Spelling Quiz</h1>
+        <p>Eclaro Academy | Grade 11 - ICT | Vocabulary Enhancement Game</p>
+    </div>
+
+    <div class="instructions">
+        📋 <strong>Instructions:</strong> Read each question carefully. Choose the CORRECT spelling of the word from the choices below. Click your answer to see if it's correct!
+    </div>
+
+    <div class="all-questions">
+
+        <!-- Q1 answer = B (necessary) -->
+        <div class="question-container q1box">
+            <div class="question-number">Question 1 of 5</div>
+            <div class="question-text">
+                Which of the following is the CORRECT spelling of the word?
+                <span class="word-highlight">n _ c _ s s _ r y</span>
+                <em style="font-size:13px; color:#a8b2d8; display:block; text-align:center;">(meaning: something that must be done or must exist)</em>
+            </div>
+            <div class="choices">
+                <label class="choice-label" for="q1a">
+                    <input type="radio" name="q1_vis" onclick="document.getElementById('q1a').checked=true">
+                    A. neccesary
+                </label>
+                <label class="choice-label" for="q1b">
+                    <input type="radio" name="q1_vis" onclick="document.getElementById('q1b').checked=true">
+                    B. necessary
+                </label>
+                <label class="choice-label" for="q1c">
+                    <input type="radio" name="q1_vis" onclick="document.getElementById('q1c').checked=true">
+                    C. necesary
+                </label>
+                <label class="choice-label" for="q1d">
+                    <input type="radio" name="q1_vis" onclick="document.getElementById('q1d').checked=true">
+                    D. nessecary
+                </label>
+            </div>
+            <div class="correct-msg">✅ CORRECT! The right spelling is "necessary" (one c, double s)</div>
+            <div class="wrong-msg">❌ WRONG! The correct answer is B. necessary</div>
+        </div>
+
+        <!-- Q2 answer = C (communicate) -->
+        <div class="question-container q2box">
+            <div class="question-number">Question 2 of 5</div>
+            <div class="question-text">
+                Which of the following is the CORRECT spelling of the word?
+                <span class="word-highlight">c _ m m _ n _ c _ t e</span>
+                <em style="font-size:13px; color:#a8b2d8; display:block; text-align:center;">(meaning: to share or exchange information with others)</em>
+            </div>
+            <div class="choices">
+                <label class="choice-label" for="q2a">
+                    <input type="radio" name="q2_vis" onclick="document.getElementById('q2a').checked=true">
+                    A. comunicate
+                </label>
+                <label class="choice-label" for="q2b">
+                    <input type="radio" name="q2_vis" onclick="document.getElementById('q2b').checked=true">
+                    B. communnicate
+                </label>
+                <label class="choice-label" for="q2c">
+                    <input type="radio" name="q2_vis" onclick="document.getElementById('q2c').checked=true">
+                    C. communicate
+                </label>
+                <label class="choice-label" for="q2d">
+                    <input type="radio" name="q2_vis" onclick="document.getElementById('q2d').checked=true">
+                    D. communicatte
+                </label>
+            </div>
+            <div class="correct-msg">✅ CORRECT! The right spelling is "communicate"</div>
+            <div class="wrong-msg">❌ WRONG! The correct answer is C. communicate</div>
+        </div>
+
+        <!-- Q3 answer = A (vocabulary) -->
+        <div class="question-container q3box">
+            <div class="question-number">Question 3 of 5</div>
+            <div class="question-text">
+                Which of the following is the CORRECT spelling of the word?
+                <span class="word-highlight">v _ c _ b _ l _ r y</span>
+                <em style="font-size:13px; color:#a8b2d8; display:block; text-align:center;">(meaning: the body of words used in a particular language or subject)</em>
+            </div>
+            <div class="choices">
+                <label class="choice-label" for="q3a">
+                    <input type="radio" name="q3_vis" onclick="document.getElementById('q3a').checked=true">
+                    A. vocabulary
+                </label>
+                <label class="choice-label" for="q3b">
+                    <input type="radio" name="q3_vis" onclick="document.getElementById('q3b').checked=true">
+                    B. vocabbulary
+                </label>
+                <label class="choice-label" for="q3c">
+                    <input type="radio" name="q3_vis" onclick="document.getElementById('q3c').checked=true">
+                    C. vocabulery
+                </label>
+                <label class="choice-label" for="q3d">
+                    <input type="radio" name="q3_vis" onclick="document.getElementById('q3d').checked=true">
+                    D. vocbulary
+                </label>
+            </div>
+            <div class="correct-msg">✅ CORRECT! The right spelling is "vocabulary"</div>
+            <div class="wrong-msg">❌ WRONG! The correct answer is A. vocabulary</div>
+        </div>
+
+        <!-- Q4 answer = D (proficiency) -->
+        <div class="question-container q4box">
+            <div class="question-number">Question 4 of 5</div>
+            <div class="question-text">
+                Which of the following is the CORRECT spelling of the word?
+                <span class="word-highlight">p r _ f _ c _ _ n c y</span>
+                <em style="font-size:13px; color:#a8b2d8; display:block; text-align:center;">(meaning: a high level of skill or competence in a subject)</em>
+            </div>
+            <div class="choices">
+                <label class="choice-label" for="q4a">
+                    <input type="radio" name="q4_vis" onclick="document.getElementById('q4a').checked=true">
+                    A. proficency
+                </label>
+                <label class="choice-label" for="q4b">
+                    <input type="radio" name="q4_vis" onclick="document.getElementById('q4b').checked=true">
+                    B. profficiency
+                </label>
+                <label class="choice-label" for="q4c">
+                    <input type="radio" name="q4_vis" onclick="document.getElementById('q4c').checked=true">
+                    C. proffeciency
+                </label>
+                <label class="choice-label" for="q4d">
+                    <input type="radio" name="q4_vis" onclick="document.getElementById('q4d').checked=true">
+                    D. proficiency
+                </label>
+            </div>
+            <div class="correct-msg">✅ CORRECT! The right spelling is "proficiency"</div>
+            <div class="wrong-msg">❌ WRONG! The correct answer is D. proficiency</div>
+        </div>
+
+        <!-- Q5 answer = B (achievement) -->
+        <div class="question-container q5box">
+            <div class="question-number">Question 5 of 5</div>
+            <div class="question-text">
+                Which of the following is the CORRECT spelling of the word?
+                <span class="word-highlight">a c h _ _ v _ m _ n t</span>
+                <em style="font-size:13px; color:#a8b2d8; display:block; text-align:center;">(meaning: a thing done successfully with effort, skill, or courage)</em>
+            </div>
+            <div class="choices">
+                <label class="choice-label" for="q5a">
+                    <input type="radio" name="q5_vis" onclick="document.getElementById('q5a').checked=true">
+                    A. acheivment
+                </label>
+                <label class="choice-label" for="q5b">
+                    <input type="radio" name="q5_vis" onclick="document.getElementById('q5b').checked=true">
+                    B. achievement
+                </label>
+                <label class="choice-label" for="q5c">
+                    <input type="radio" name="q5_vis" onclick="document.getElementById('q5c').checked=true">
+                    C. achievment
+                </label>
+                <label class="choice-label" for="q5d">
+                    <input type="radio" name="q5_vis" onclick="document.getElementById('q5d').checked=true">
+                    D. achevement
+                </label>
+            </div>
+            <div class="correct-msg">✅ CORRECT! The right spelling is "achievement"</div>
+            <div class="wrong-msg">❌ WRONG! The correct answer is B. achievement</div>
+        </div>
+
+    </div>
+
+    <!-- SCORE SUMMARY SECTION -->
+    <div class="score-summary">
+        <h2>📊 Your Score Summary</h2>
+        <p style="color:#a8b2d8; font-size:13px; margin-bottom:20px;">Answer all questions above first, then check your results here!</p>
+
+        <div class="score-results">
+            <div class="result-row s-q1">
+                <span class="result-label">Question 1:</span>
+                <span class="r-default">— not answered yet</span>
+                <span class="r-correct">✅ Correct!</span>
+                <span class="r-wrong">❌ Wrong</span>
+            </div>
+            <div class="result-row s-q2">
+                <span class="result-label">Question 2:</span>
+                <span class="r-default">— not answered yet</span>
+                <span class="r-correct">✅ Correct!</span>
+                <span class="r-wrong">❌ Wrong</span>
+            </div>
+            <div class="result-row s-q3">
+                <span class="result-label">Question 3:</span>
+                <span class="r-default">— not answered yet</span>
+                <span class="r-correct">✅ Correct!</span>
+                <span class="r-wrong">❌ Wrong</span>
+            </div>
+            <div class="result-row s-q4">
+                <span class="result-label">Question 4:</span>
+                <span class="r-default">— not answered yet</span>
+                <span class="r-correct">✅ Correct!</span>
+                <span class="r-wrong">❌ Wrong</span>
+            </div>
+            <div class="result-row s-q5">
+                <span class="result-label">Question 5:</span>
+                <span class="r-default">— not answered yet</span>
+                <span class="r-correct">✅ Correct!</span>
+                <span class="r-wrong">❌ Wrong</span>
+            </div>
+        </div>
+
+        <div class="score-messages">
+            <p style="color:#a8b2d8; font-size:13px; margin-bottom:8px;">Count your ✅ above then find your score message below:</p>
+            <div class="score-msg msg-1">1 / 5 &nbsp;—&nbsp; Nice try! 😅</div>
+            <div class="score-msg msg-2">2 / 5 &nbsp;—&nbsp; Well done! 🙂</div>
+            <div class="score-msg msg-3">3 / 5 &nbsp;—&nbsp; Good job! 👍</div>
+            <div class="score-msg msg-4">4 / 5 &nbsp;—&nbsp; Wow nice work! 🔥</div>
+            <div class="score-msg msg-5">5 / 5 &nbsp;—&nbsp; Incredible! 🏆</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Eclaro Academy | Grade 11-ICT | Practical Research 1 | March 2026</p>
+    </div>
